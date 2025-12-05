@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\CodingManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{355913A2-DC08-430A-9490-41F60CA6A082}|CodingManagement.csproj|c:\\users\\hp\\source\\repos\\codingmanagement\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{355913A2-DC08-430A-9490-41F60CA6A082}|CodingManagement.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355913A2-DC08-430A-9490-41F60CA6A082}|CodingManagement.csproj|c:\\users\\hp\\source\\repos\\codingmanagement\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{355913A2-DC08-430A-9490-41F60CA6A082}|CodingManagement.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355913A2-DC08-430A-9490-41F60CA6A082}|CodingManagement.csproj|c:\\users\\hp\\source\\repos\\codingmanagement\\pages\\complete projects\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{355913A2-DC08-430A-9490-41F60CA6A082}|CodingManagement.csproj|solutionrelative:pages\\complete projects\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355913A2-DC08-430A-9490-41F60CA6A082}|CodingManagement.csproj|c:\\users\\hp\\source\\repos\\codingmanagement\\pages\\active members\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{355913A2-DC08-430A-9490-41F60CA6A082}|CodingManagement.csproj|solutionrelative:pages\\active members\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355913A2-DC08-430A-9490-41F60CA6A082}|CodingManagement.csproj|c:\\users\\hp\\source\\repos\\codingmanagement\\pages\\total projects\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{355913A2-DC08-430A-9490-41F60CA6A082}|CodingManagement.csproj|solutionrelative:pages\\total projects\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355913A2-DC08-430A-9490-41F60CA6A082}|CodingManagement.csproj|c:\\users\\hp\\source\\repos\\codingmanagement\\pages\\admin panel\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{355913A2-DC08-430A-9490-41F60CA6A082}|CodingManagement.csproj|solutionrelative:pages\\admin panel\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355913A2-DC08-430A-9490-41F60CA6A082}|CodingManagement.csproj|c:\\users\\hp\\source\\repos\\codingmanagement\\pages\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{355913A2-DC08-430A-9490-41F60CA6A082}|CodingManagement.csproj|solutionrelative:pages\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\CodingManagement\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\CodingManagement\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T16:20:17.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\CodingManagement\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\CodingManagement\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T16:19:26.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\CodingManagement\\Pages\\Complete Projects\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Complete Projects\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\CodingManagement\\Pages\\Complete Projects\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Complete Projects\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T16:17:52.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\CodingManagement\\Pages\\Active members\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Active members\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\CodingManagement\\Pages\\Active members\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Active members\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T16:17:03.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\CodingManagement\\Pages\\Total Projects\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Total Projects\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\CodingManagement\\Pages\\Total Projects\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Total Projects\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T16:16:09.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\CodingManagement\\Pages\\Admin Panel\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Admin Panel\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\CodingManagement\\Pages\\Admin Panel\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Admin Panel\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T16:15:22.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\CodingManagement\\Pages\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\CodingManagement\\Pages\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T16:14:19.869Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

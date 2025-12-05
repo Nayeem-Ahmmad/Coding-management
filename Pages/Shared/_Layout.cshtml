@@ -1,0 +1,92 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - CodingManagement</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/CodingManagement.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            
+            <a class="navbar-brand" asp-area="" asp-page="/Index" style="display:flex; align-items:center;">
+                <img src="https://www.entrepreneur.com/wp-content/uploads/sites/2/2022/04/1649279368-Ent-2022Python.jpeg"
+                     alt="Coding Logo"
+                     style="height:40px; width:40px; border-radius:50%; margin-right:12px;" />
+                     CodingManagement
+            </a>
+
+
+
+            
+            <div class="container">
+
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+
+                        @* Home menu *@
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-page="/Index">Home</a>
+                        </li>
+
+                        <!-- 🔥 admin Menus -->
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-page="/Admin Panel/Index">Admin</a>
+                        </li>
+
+                        @* dashboard *@
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-page="/Dashboard/Index">Dashboard</a>
+                        </li>
+
+                        @* total project *@
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-page="/Total Projects/Index">Total Projects</a>
+                        </li>
+
+                        @* complete project *@
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-page="/Complete Projects/Index">Complete Projects</a>
+                        </li>
+
+                        @* Active Members *@
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-page="/Active members/Index">Active members</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-page="/Privacy">Privacy</a>
+                        </li>
+
+                    </ul>
+
+                    <partial name="_LoginPartial" />
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; @DateTime.Now.Year - CodingManagement -
+            <a asp-area="" asp-page="/Privacy">Privacy</a>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
